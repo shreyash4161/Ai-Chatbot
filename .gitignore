@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+chroma/
+backend/storage/documents/*
+!backend/storage/documents/.gitkeep
+backend/storage/tool-workspace/*
+!backend/storage/tool-workspace/.gitkeep
+frontend/.vite
+*.log

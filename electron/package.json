@@ -1,0 +1,17 @@
+{
+  "name": "jarwis-electron",
+  "version": "1.0.0",
+  "private": true,
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "dev": "cross-env ELECTRON_RENDERER_URL=http://localhost:5173 electron .",
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "^35.1.5"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3"
+  }
+}

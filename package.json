@@ -1,0 +1,22 @@
+{
+  "name": "jarwis",
+  "version": "1.0.0",
+  "private": true,
+  "description": "JARWIS - Personal AI Assistant with memory, RAG, voice, and global shortcut activation.",
+  "workspaces": [
+    "frontend",
+    "backend",
+    "electron"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace backend\" \"npm run dev --workspace frontend\" \"npm run dev --workspace electron\"",
+    "dev:backend": "npm run dev --workspace backend",
+    "dev:frontend": "npm run dev --workspace frontend",
+    "dev:electron": "npm run dev --workspace electron",
+    "build": "npm run build --workspace frontend",
+    "start": "concurrently \"npm run start --workspace backend\" \"npm run start --workspace electron\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
